@@ -5,7 +5,7 @@ import "bootstrap-icons/font/bootstrap-icons.css"; // ← NEW
 //--------------------------------------------------------------
 // If you have custom global styles, import them as well:
 //--------------------------------------------------------------
-import '/src/styles/style.css';
+import './styles/style.css';
 
 //--------------------------------------------------------------
 // Custom global JS code (shared with all pages)can go here.
