@@ -9,9 +9,13 @@
   },
   "dependencies": {
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.8"
+    "bootstrap": "^5.3.8",
+    "firebase": "^13.4.0"
   },
   "devDependencies": {
     "vite": "^7.1.9"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node"
   }
 }
